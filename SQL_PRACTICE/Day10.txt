@@ -1,4 +1,4 @@
-Day07.txt
+Day10.txt
 
 SQL
 Problem: LeetCode 620 — Not Boring Movies
