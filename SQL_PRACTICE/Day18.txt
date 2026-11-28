@@ -1,0 +1,53 @@
+596. Classes With at Least 5 Students
+
+Table: Courses
+
++-------------+---------+
+| Column Name | Type    |
++-------------+---------+
+| student     | varchar |
+| class       | varchar |
++-------------+---------+
+(student, class) is the primary key (combination of columns with unique values) for this table.
+Each row of this table indicates the name of a student and the class in which they are enrolled.
+
+Write a solution to find all the classes that have at least five students.
+
+Return the result table in any order.
+
+ANS - 
+
+SELECT CLASS
+FROM Courses
+GROUP BY CLASS
+HAVING COUNT(*)>=5
+
+
+----------------------------------------------------
+
+1050. Actors and Directors Who Cooperated At Least Three Times
+
+Table: ActorDirector
+
++-------------+---------+
+| Column Name | Type    |
++-------------+---------+
+| actor_id    | int     |
+| director_id | int     |
+| timestamp   | int     |
++-------------+---------+
+timestamp is the primary key (column with unique values) for this table.
+
+Write a solution to find all the pairs (actor_id, director_id) where the actor has cooperated with the director at least three times.
+
+Return the result table in any order.
+
+ANS - 
+
+
+SELECT actor_id,director_id
+FROM ActorDirector
+GROUP BY actor_id,director_id
+HAVING COUNT(*)>=3
+
+
